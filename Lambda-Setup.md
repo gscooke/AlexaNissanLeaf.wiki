@@ -21,3 +21,9 @@ Click 'Create function'
 Scroll down to the Function code box, and in the Code entry type dropdown, select Upload a .Zip file, click the upload button and upload a copy of the deploy.zip file included in this repository.
 
 Click Save
+
+If all has gone well, the function will now be saved and ready for configuration. If you can't see three files listed in the Function Code editor after the save has finished, refresh the page.
+
+After this, scroll to the top of the page and copy the ARN value (e.g. arn:aws:lambda:us-east-1:123123123123:function:myElectricCar) and copy it, you'll need this value for your alexa skill.
+
+The rest of the configuration can happen later once you've got some more values
