@@ -23,3 +23,5 @@ Copy the ARN value again which will be used in the _scheduledEventArn_ parameter
 
 Copy the name of your rule which will be used in the _scheduledEventName_ parameter for your Lambda function.
 
+Now select 'Actions' and then 'Edit' at the top right of the screen, and modify the Targets Constant (JSON text) value. Replace the example ARN given above with the ARN that you just copied, then click 'Configure details' and then 'Update rule'
+
