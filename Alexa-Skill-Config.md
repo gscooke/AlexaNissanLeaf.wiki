@@ -34,4 +34,5 @@ Click Next
 ## page 4 - Test
 Enable the interaction, but your function won't work yet.
 
-Now copy the ID value shown in the header information, this is the _applicationId_ value which you will use in your Lambda function.
+## Finally
+Copy the ID value shown in the header information, this is the _applicationId_ value which you will use in your Lambda function.
